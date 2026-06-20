@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Delete Attendance</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="containerss">
+        <h1>Delete Attendance Record</h1>
+        <!-- form -->
+        <form action="/delete-attendance" method="POST">
+            <label for="attendance_id">Select Attendance to Delete:</label>
+            <select name="attendance_id" id="attendance_id" required>
+                <option value="" disabled selected>Select Attendance</option>
+                <% records.forEach(record => { %>
+                    <option value="<%= record.id %>">
+                        <%= record.name %> - <%= record.date %> - <%= record.status %>
+                    </option>
+                <% }) %>
+            </select><br><br>
+            <button type="submit">Delete Attendance</button>
+        </form>
+    </div>
+</body>
+</html>

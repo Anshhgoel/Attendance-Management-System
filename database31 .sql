@@ -1,0 +1,1 @@
+SELECT * FROM stud3projdb.attendance_record;

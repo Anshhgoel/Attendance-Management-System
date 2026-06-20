@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Attendance Records</title>
+</head>
+<body>
+    <h1>Attendance Records</h1>
+    <!-- table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Student ID</th>
+                <th>Student Name</th>
+                <th>Date</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <% records.forEach(record => { %>
+                <tr>
+                    <td><%= record.id %></td>
+                    <td><%= record.name %></td>
+                    <td><%= record.date %></td>
+                    <td><%= record.status %></td>
+                </tr>
+            <% }); %>
+        </tbody>
+    </table>
+    <a href="/mark-attendance">Mark Attendance</a><br>
+    <a href="/delete-attendance">Delete Attendance</a>
+
+</body>
+</html>
